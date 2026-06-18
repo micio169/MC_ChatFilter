@@ -1,0 +1,12 @@
+name: ChatFilter
+version: 1.0
+main: com.taekbly.chatfilter.ChatFilter
+api-version: '1.21'
+authors: [micio]
+description: 실시간 채팅 로그 필터 및 광고 유포자 자동 킥 시스템
+
+commands:
+  욕설추가:
+    description: 필터링할 욕설을 실시간으로 추가합니다.
+    permission: op
+    usage: /욕설추가 [단어]
